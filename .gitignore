@@ -1,0 +1,109 @@
+# ----------------------------------------
+# Unity
+# ----------------------------------------
+
+# Pastas geradas automaticamente
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+MemoryCaptures/
+Recording/
+
+# Unity Package Manager
+UnityPackageManager/
+
+# ----------------------------------------
+# IDEs e editores
+# ----------------------------------------
+
+# Visual Studio / VSCode
+.vscode/
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+
+# Rider / JetBrains
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# ----------------------------------------
+# Arquivos temporários e backups
+# ----------------------------------------
+*.pidb
+*.pidb.meta
+*.mdb
+*.pdb
+*.tmp
+*.bak
+*.log
+
+# Arquivos gerados por merge
+*.orig
+
+# ----------------------------------------
+# SO: macOS
+# ----------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# ----------------------------------------
+# SO: Windows
+# ----------------------------------------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ----------------------------------------
+# Unity Asset Store Tools
+# ----------------------------------------
+Assets/AssetStoreTools*
+
+# ----------------------------------------
+# TextMesh Pro cache
+# ----------------------------------------
+Assets/TextMesh Pro/**/Fonts/*.asset
+
+# ----------------------------------------
+# Addressables
+# ----------------------------------------
+Assets/AddressableAssetsData/*/addressables_content_state.bin
+
+# ----------------------------------------
+# Plastic SCM
+# ----------------------------------------
+.plastic/
+PlasticSCM/
+
+# ----------------------------------------
+# Unity Collaborate
+# ----------------------------------------
+.collabignore
+.collab/
+
+# ----------------------------------------
+# Crash reports
+# ----------------------------------------
+sysinfo.txt
+
+# ----------------------------------------
+# Arquivos de build
+# ----------------------------------------
+*.apk
+*.aab
+*.unitypackage
+*.xcodeproj
+*.xcworkspace
