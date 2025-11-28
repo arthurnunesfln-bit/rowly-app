@@ -1,0 +1,137 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0f82074447bf0d48aa2a5fa1b33e5f4, type: 3}
+  m_Name: RankingSeed
+  m_EditorClassIdentifier: 
+  distance100:
+  - userId: seed:ana
+    playerName: Ana
+    time: 36.2
+    characterId: 0
+  - userId: seed:bruno
+    playerName: Bruno
+    time: 37.4
+    characterId: 1
+  - userId: seed:carla
+    playerName: Carla
+    time: 38.6
+    characterId: 0
+  - userId: seed:diego
+    playerName: Diego
+    time: 39.8
+    characterId: 1
+  - userId: seed:elisa
+    playerName: Elisa
+    time: 40.7
+    characterId: 0
+  - userId: seed:felipe
+    playerName: Felipe
+    time: 41.3
+    characterId: 1
+  - userId: seed:gi
+    playerName: Gi
+    time: 42.1
+    characterId: 0
+  - userId: seed:hugo
+    playerName: Hugo
+    time: 43
+    characterId: 1
+  - userId: seed:isabela
+    playerName: Isabela
+    time: 44.2
+    characterId: 0
+  - userId: seed:joao
+    playerName: "Jo\xE3o"
+    time: 45
+    characterId: 1
+  distance250:
+  - userId: seed:karen
+    playerName: Karen
+    time: 110.8
+    characterId: 0
+  - userId: seed:leo
+    playerName: Leo
+    time: 113.6
+    characterId: 1
+  - userId: seed:mari
+    playerName: Mari
+    time: 116.4
+    characterId: 0
+  - userId: seed:nuno
+    playerName: Nuno
+    time: 119.1
+    characterId: 1
+  - userId: seed:olivia
+    playerName: "Ol\xEDvia"
+    time: 121.9
+    characterId: 0
+  - userId: seed:paulo
+    playerName: Paulo
+    time: 124.7
+    characterId: 1
+  - userId: seed:queila
+    playerName: Queila
+    time: 127.2
+    characterId: 0
+  - userId: seed:rafa
+    playerName: Rafa
+    time: 129.5
+    characterId: 1
+  - userId: seed:sara
+    playerName: Sara
+    time: 132.1
+    characterId: 0
+  - userId: seed:tiago
+    playerName: Tiago
+    time: 135
+    characterId: 1
+  distance500:
+  - userId: seed:uly
+    playerName: Uly
+    time: 250.1
+    characterId: 0
+  - userId: seed:victor
+    playerName: Victor
+    time: 252.8
+    characterId: 1
+  - userId: seed:wendy
+    playerName: Wendy
+    time: 255.6
+    characterId: 0
+  - userId: seed:xavier
+    playerName: Xavier
+    time: 258.2
+    characterId: 1
+  - userId: seed:yara
+    playerName: Yara
+    time: 260.9
+    characterId: 0
+  - userId: seed:zeca
+    playerName: Zeca
+    time: 263.3
+    characterId: 1
+  - userId: seed:bel
+    playerName: Bel
+    time: 265.7
+    characterId: 0
+  - userId: "seed:cau\xE3"
+    playerName: "Cau\xE3"
+    time: 267.5
+    characterId: 1
+  - userId: seed:debora
+    playerName: "D\xE9bora"
+    time: 268.9
+    characterId: 0
+  - userId: seed:edu
+    playerName: Edu
+    time: 270
+    characterId: 1

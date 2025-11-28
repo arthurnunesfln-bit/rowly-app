@@ -1,0 +1,18 @@
+Library: H:\Overleap HD\Projetos\Arthur Remo\project-rower\Temp\BurstOutput\tempburstlibs\arm64-v8a\lib_burst_generated
+--platform=Android
+--backend=burst-llvm-18
+--target=ARMV8A_AARCH64
+--global-safety-checks-setting=Off
+--meta-data-generation=False
+--dump=Function
+--float-precision=Standard
+--target-framework=NetFramework
+--generate-link-xml=Temp\burst.link.xml
+--temp-folder=H:\Overleap HD\Projetos\Arthur Remo\project-rower\Temp\Burst
+--debug=Full
+--key-folder=H:/Unity/Unity Hub/Editor/6000.1.4f1/Editor/Data/PlaybackEngines/AndroidPlayer
+--decode-folder=H:\Overleap HD\Projetos\Arthur Remo\project-rower\Library\Burst
+--output=H:\Overleap HD\Projetos\Arthur Remo\project-rower\Temp\BurstOutput\tempburstlibs\arm64-v8a\lib_burst_generated
+--pdb-search-paths=Temp/ManagedSymbols/
+
+

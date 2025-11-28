@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eb33be0236c4b844c87c07a44dec6cda, type: 3}
+  m_Name: SfxCatalog
+  m_EditorClassIdentifier: 
+  entries:
+  - key: ui_click
+    clip: {fileID: 8300000, guid: 6a6bb4f54ee47c54eb47cb18481f6fb3, type: 3}
+  - key: countdown
+    clip: {fileID: 8300000, guid: defe6c262d915124f8f762379341d88f, type: 3}
+  - key: ui_select
+    clip: {fileID: 8300000, guid: 87af9895eb359f44fb22a8896308984f, type: 3}
+  - key: ui_play_1
+    clip: {fileID: 8300000, guid: 9cd0abf23a7f29c478a66d41b77e7eef, type: 3}
+  - key: ui_play_2
+    clip: {fileID: 8300000, guid: 571ee28556d49664e95a5b2c672e5a6e, type: 3}
+  - key: ui_input
+    clip: {fileID: 8300000, guid: a3412ac29a372424cb06fbca99c831a0, type: 3}
+  - key: connect
+    clip: {fileID: 8300000, guid: 043f05580b4ffb646babd26e2a369200, type: 3}
+  - key: disconnect
+    clip: {fileID: 8300000, guid: 125bffa68f80ff74baf7bef0454467fc, type: 3}
+  - key: plug_in
+    clip: {fileID: 8300000, guid: 8c67a6c9d4fc4ca4d86cd8c39723f56b, type: 3}
+  - key: plug_out
+    clip: {fileID: 8300000, guid: c78c04bb1b5d54f4387f8fee235fa83d, type: 3}
+  - key: finish
+    clip: {fileID: 8300000, guid: 5d83229eb300f1d48a7dd3b0274f22f0, type: 3}

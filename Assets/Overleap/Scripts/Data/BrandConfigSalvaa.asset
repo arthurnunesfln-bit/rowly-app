@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 885ab746f75e3c24baa12018b1f16ec0, type: 3}
+  m_Name: BrandConfigSalvaa
+  m_EditorClassIdentifier: 
+  brandName: Salvaa
+  avatarSelectionMaleSprite: {fileID: 21300000, guid: 1f4dac37e391f0644899de7163ec2e41, type: 3}
+  avatarSelectionFemaleSprite: {fileID: 21300000, guid: e1b7aa6788613ea41a08784467e94537, type: 3}
+  challengeSelectionMaleSprite: {fileID: 21300000, guid: 1f4dac37e391f0644899de7163ec2e41, type: 3}
+  challengeSelectionFemaleSprite: {fileID: 21300000, guid: e1b7aa6788613ea41a08784467e94537, type: 3}
+  maleShirtMaterial: {fileID: 2100000, guid: c56732644c9a4ca498843ea4fd61b315, type: 2}
+  femaleShirtMaterial: {fileID: 2100000, guid: 1da7f17bcef0d504d9de4168dc376923, type: 2}
+  boatMaterial: {fileID: 2100000, guid: c499ceb85b5251343bc03eb77b373370, type: 2}
+  pyramidBoatMaterial: {fileID: 2100000, guid: 66112db8235426d4094a88004b367f4e, type: 2}
+  checkpointMaterial: {fileID: 2100000, guid: e8c81821f527a2b40bc2cd911f11cea3, type: 2}
