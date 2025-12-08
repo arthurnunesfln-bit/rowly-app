@@ -55,6 +55,10 @@ public class RankingUIController : MonoBehaviour
         if (readChallengeFromGameManager && GameManager.Instance != null)
             challengeMeters = GameManager.Instance.ChallengeDistance;
 
+        // Fallback: se ChallengeDistance não foi setado (0), usar 100m como padrão
+        if (challengeMeters == 0)
+            challengeMeters = 100;
+
         string localUserId = localUserIdOverride;
         if (readLocalUserFromGameManager && GameManager.Instance != null)
             localUserId = GameManager.Instance.PhoneE164;
