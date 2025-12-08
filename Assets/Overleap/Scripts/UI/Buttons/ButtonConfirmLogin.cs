@@ -30,6 +30,9 @@ public class ButtonConfirmLogin : MonoBehaviour
     // Telefone temporário para passar entre cenas (usado quando vai para cena de cadastro)
     private static string pendingPhoneE164 = null;
 
+    // Key para salvar último telefone (usado no auto-login do Companion)
+    private const string LAST_PHONE_KEY = "companion_last_phone";
+
     void Awake()
     {
         if (nameInput) nameInput.onValueChanged.AddListener(_ => UpdateState());
@@ -140,6 +143,10 @@ public class ButtonConfirmLogin : MonoBehaviour
             displayName: displayName,
             characterId: null
         );
+
+        // Salvar telefone para auto-login do Companion
+        PlayerPrefs.SetString(LAST_PHONE_KEY, phoneE164);
+        PlayerPrefs.Save();
 
         // Aguardar login do PlayFab antes de trocar de cena
         StartCoroutine(WaitForPlayFabAndLoadScene());
@@ -305,6 +312,10 @@ public class ButtonConfirmLogin : MonoBehaviour
                 displayName: null, // Não precisa de nome para conta existente, PlayFab vai fornecer
                 characterId: null
             );
+
+            // Salvar telefone para auto-login do Companion
+            PlayerPrefs.SetString(LAST_PHONE_KEY, phoneE164);
+            PlayerPrefs.Save();
             
             // Fazer login no PlayFab e sincronizar dados
             if (PlayFabAuthManager.Instance != null)

@@ -6,46 +6,16 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Overleap/Scenes/0.SplashScene.unity
-    guid: 7e02947ea856ea943a64aa4a80533011
+    path: Assets/Overleap/Scenes/Companion/0.SplashScene(Companion).unity
+    guid: 12976a1af292242d19243266c1d4dee5
   - enabled: 1
-    path: Assets/Overleap/Scenes/1.ConnectionScene.unity
-    guid: 551f6ef095b496b47a007d3ca6944c07
+    path: Assets/Overleap/Scenes/Companion/2.LoginScene(Companion).unity
+    guid: b686d411a59924136abe038a6d950fab
   - enabled: 1
-    path: Assets/Overleap/Scenes/2.LoginScene.unity
-    guid: 2a4234da8e2692e46acf56222645485b
+    path: Assets/Overleap/Scenes/Companion/6.RankingScene(Companion).unity
+    guid: 7ecfcf6a923b64f488954f1b53cc3337
   - enabled: 1
-    path: Assets/Overleap/Scenes/2.1.SignupScene.unity
-    guid: 124e72c66537acc45a4c4ed3875c90db
-  - enabled: 1
-    path: Assets/Overleap/Scenes/3.AvatarSelectionScene.unity
-    guid: a3cb07ff1831d7f49b4e3a2994b06ccc
-  - enabled: 1
-    path: Assets/Overleap/Scenes/4.Home.unity
-    guid: cd5cef76449ad15469ef9dd36f02c982
-  - enabled: 1
-    path: Assets/Overleap/Scenes/4.1.ChallengeSelectionScene.unity
-    guid: 8787173d894782548b2316f728a68927
-  - enabled: 1
-    path: Assets/Overleap/Scenes/4.2.FreeRow.unity
-    guid: 3eed5dc3c9131d94fa645211b5f124b0
-  - enabled: 1
-    path: Assets/Overleap/Scenes/4.3.Tutorial.unity
-    guid: f970ba58f218e654092c1bd4623c32f9
-  - enabled: 1
-    path: Assets/Overleap/Scenes/5.GameScene.unity
-    guid: 7bdc4629d1c39cc4e8e9ec803c7460f8
-  - enabled: 1
-    path: Assets/Overleap/Scenes/6.RankingScene.unity
-    guid: 5ad7b2ddea3456a40b0fadbe29a628af
-  - enabled: 1
-    path: Assets/Overleap/Scenes/LoadingScene.unity
-    guid: ae7fba66f17911248937d34576d3ed79
-  - enabled: 1
-    path: Assets/Overleap/Scenes/ExportScene.unity
-    guid: 71e4f39d74b5a2b4c80084e061b84e55
-  - enabled: 1
-    path: Assets/Overleap/Scenes/7.ProfileScene.unity
-    guid: 37811f74fe0be644d90656860fab620b
+    path: Assets/Overleap/Scenes/Companion/7.ProfileScene(Companion).unity
+    guid: 8b7914fc65e3e44668980b14d2937fcd
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0

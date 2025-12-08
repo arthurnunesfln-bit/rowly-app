@@ -3,9 +3,16 @@ using UnityEngine.Video;
 
 public class SplashScreenController : MonoBehaviour
 {
-    [Header("Referências")]
+    [Header("ReferÃªncias")]
     public VideoPlayer videoPlayer;
     public VideoClip splashClip;
+
+    [Header("Auto-Login (Companion)")]
+    [SerializeField] private bool enableAutoLogin = false;
+    [SerializeField] private string autoLoginTargetScene = "Companion.ProfileScene";
+    [SerializeField] private string loginScene = "Companion.LoginScene";
+
+    private const string LAST_PHONE_KEY = "companion_last_phone";
 
     void Start()
     {
@@ -14,7 +21,7 @@ public class SplashScreenController : MonoBehaviour
 
         if (videoPlayer == null || splashClip == null)
         {
-            Debug.LogError("VideoPlayer ou SplashClip não configurados!");
+            Debug.LogError("VideoPlayer ou SplashClip nÃ£o configurados!");
             return;
         }
 
@@ -27,18 +34,43 @@ public class SplashScreenController : MonoBehaviour
 
     void OnVideoEnd(VideoPlayer vp)
     {
-        // Limpa recursos do vídeo
+        // Limpa recursos do vÃ­deo
         videoPlayer.clip = null;
         videoPlayer.targetTexture?.Release();
 
-        // Remove o VideoPlayer se não precisar mais
+        // Remove o VideoPlayer se nÃ£o precisar mais
         Destroy(videoPlayer.gameObject);
 
-        // Carrega a próxima cena
-        SceneTransitionManager.LoadNextScene();
+        // Decidir prÃ³xima cena
+        if (enableAutoLogin)
+        {
+            TryAutoLogin();
+        }
+        else
+        {
+            SceneTransitionManager.LoadNextScene();
+        }
 
-        // Força GC
+        // ForÃ§a GC
         Resources.UnloadUnusedAssets();
         System.GC.Collect();
+    }
+
+    private void TryAutoLogin()
+    {
+        string savedPhone = PlayerPrefs.GetString(LAST_PHONE_KEY, "");
+        
+        if (!string.IsNullOrEmpty(savedPhone))
+        {
+            Debug.Log($"[Splash] Auto-login com: {savedPhone}");
+            GameManager.Instance.LoginOrCreate(savedPhone, null);
+            PlayFabAuthManager.Instance?.LoginPlayer();
+            SceneTransitionManager.LoadScene(autoLoginTargetScene);
+        }
+        else
+        {
+            Debug.Log("[Splash] Sem telefone salvo - indo para login");
+            SceneTransitionManager.LoadScene(loginScene);
+        }
     }
 }
